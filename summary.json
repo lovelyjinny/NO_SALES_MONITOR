@@ -2,60 +2,78 @@
  "board": "no-sales",
  "stage": 6,
  "unit": "건",
- "asof": "2026-11-23",
- "generated": "2026-11-23 09:03:43",
- "source": "무매출·미출고 분석 2026-11-23 회차 (직전 2026-11-20 대비)",
+ "asof": "2026-11-30",
+ "generated": "2026-11-30 08:53:59",
+ "source": "무매출·미출고 분석 2026-11-30 회차 (직전 2026-11-23 대비)",
  "key": [
   {
    "name": "무매출 스타일",
-   "value": 4221,
+   "value": 4114,
    "unit": "건",
-   "text": "4,221건",
-   "delta": -116,
+   "text": "4,114건",
+   "delta": -107,
    "better": "down"
   },
   {
    "name": "미출고 스타일",
-   "value": 7850,
+   "value": 9723,
    "unit": "건",
-   "text": "7,850건",
-   "delta": -34,
+   "text": "9,723건",
+   "delta": 1873,
    "better": "down"
   },
   {
    "name": "지점×스타일 무매출",
-   "value": 74583,
+   "value": 73421,
    "unit": "건",
-   "text": "74,583건",
-   "delta": -1872,
+   "text": "73,421건",
+   "delta": -1162,
    "better": "down"
   }
  ],
  "blocked": [
   {
-   "what": "송파점(직영점) 무매출 3,476건 · 직전 회차보다 ▲96건",
-   "size": 3476,
+   "what": "순천점(직영점) 무매출 1,249건 · 직전 회차보다 ▲290건",
+   "size": 1249,
    "unit": "건",
-   "size_text": "3,476건",
-   "delta": 96,
+   "size_text": "1,249건",
+   "delta": 290,
    "better": "down",
    "deadline": null
   },
   {
-   "what": "수성점(그외) 무매출 817건 · 직전 회차보다 ▲5건",
-   "size": 817,
+   "what": "인천점(그외) 무매출 357건 · 직전 회차보다 ▲179건",
+   "size": 357,
    "unit": "건",
-   "size_text": "817건",
-   "delta": 5,
+   "size_text": "357건",
+   "delta": 179,
    "better": "down",
    "deadline": null
   },
   {
-   "what": "인천점(그외) 무매출 178건 · 직전 회차보다 ▲1건",
-   "size": 178,
+   "what": "전주점(그외) 무매출 366건 · 직전 회차보다 ▲169건",
+   "size": 366,
    "unit": "건",
-   "size_text": "178건",
-   "delta": 1,
+   "size_text": "366건",
+   "delta": 169,
+   "better": "down",
+   "deadline": null
+  },
+  {
+   "what": "분당점(직영점) 무매출 4,575건 · 직전 회차보다 ▲148건",
+   "size": 4575,
+   "unit": "건",
+   "size_text": "4,575건",
+   "delta": 148,
+   "better": "down",
+   "deadline": null
+  },
+  {
+   "what": "NC대전 유성점(그외) 무매출 2,610건 · 직전 회차보다 ▲126건",
+   "size": 2610,
+   "unit": "건",
+   "size_text": "2,610건",
+   "delta": 126,
    "better": "down",
    "deadline": null
   }
