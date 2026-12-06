@@ -2,78 +2,51 @@
  "board": "no-sales",
  "stage": 6,
  "unit": "건",
- "asof": "2026-12-04",
- "generated": "2026-12-04 08:42:11",
- "source": "무매출·미출고 분석 2026-12-04 회차 (직전 2026-11-30 대비)",
+ "asof": "2026-12-07",
+ "generated": "2026-12-07 08:50:48",
+ "source": "무매출·미출고 분석 2026-12-07 회차 (직전 2026-12-04 대비)",
  "key": [
   {
    "name": "무매출 스타일",
-   "value": 4390,
+   "value": 4056,
    "unit": "건",
-   "text": "4,390건",
-   "delta": 276,
+   "text": "4,056건",
+   "delta": -334,
    "better": "down"
   },
   {
    "name": "미출고 스타일",
-   "value": 11973,
+   "value": 12512,
    "unit": "건",
-   "text": "11,973건",
-   "delta": 2250,
+   "text": "12,512건",
+   "delta": 539,
    "better": "down"
   },
   {
    "name": "지점×스타일 무매출",
-   "value": 85800,
+   "value": 83417,
    "unit": "건",
-   "text": "85,800건",
-   "delta": 12379,
+   "text": "83,417건",
+   "delta": -2383,
    "better": "down"
   }
  ],
  "blocked": [
   {
-   "what": "강서점(직영점) 무매출 6,941건 · 직전 회차보다 ▲1,516건",
-   "size": 6941,
+   "what": "강북점(그외) 무매출 706건 · 직전 회차보다 ▲71건",
+   "size": 706,
    "unit": "건",
-   "size_text": "6,941건",
-   "delta": 1516,
+   "size_text": "706건",
+   "delta": 71,
    "better": "down",
    "deadline": null
   },
   {
-   "what": "분당점(직영점) 무매출 5,765건 · 직전 회차보다 ▲1,190건",
-   "size": 5765,
+   "what": "수성점(그외) 무매출 848건 · 직전 회차보다 ▲29건",
+   "size": 848,
    "unit": "건",
-   "size_text": "5,765건",
-   "delta": 1190,
-   "better": "down",
-   "deadline": null
-  },
-  {
-   "what": "천호2점(직영점) 무매출 3,905건 · 직전 회차보다 ▲1,010건",
-   "size": 3905,
-   "unit": "건",
-   "size_text": "3,905건",
-   "delta": 1010,
-   "better": "down",
-   "deadline": null
-  },
-  {
-   "what": "송파점(직영점) 무매출 4,483건 · 직전 회차보다 ▲965건",
-   "size": 4483,
-   "unit": "건",
-   "size_text": "4,483건",
-   "delta": 965,
-   "better": "down",
-   "deadline": null
-  },
-  {
-   "what": "강남점(직영점) 무매출 4,440건 · 직전 회차보다 ▲718건",
-   "size": 4440,
-   "unit": "건",
-   "size_text": "4,440건",
-   "delta": 718,
+   "size_text": "848건",
+   "delta": 29,
    "better": "down",
    "deadline": null
   }
