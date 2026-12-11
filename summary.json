@@ -2,51 +2,78 @@
  "board": "no-sales",
  "stage": 6,
  "unit": "건",
- "asof": "2026-12-07",
- "generated": "2026-12-07 09:02:50",
- "source": "무매출·미출고 분석 2026-12-07 회차 (직전 2026-12-04 대비)",
+ "asof": "2026-12-11",
+ "generated": "2026-12-11 10:31:41",
+ "source": "무매출·미출고 분석 2026-12-11 회차 (직전 2026-12-07 대비)",
  "key": [
   {
    "name": "무매출 스타일",
-   "value": 4056,
+   "value": 4182,
    "unit": "건",
-   "text": "4,056건",
-   "delta": -334,
+   "text": "4,182건",
+   "delta": 126,
    "better": "down"
   },
   {
    "name": "미출고 스타일",
-   "value": 12512,
+   "value": 12278,
    "unit": "건",
-   "text": "12,512건",
-   "delta": 539,
+   "text": "12,278건",
+   "delta": -234,
    "better": "down"
   },
   {
    "name": "지점×스타일 무매출",
-   "value": 83417,
+   "value": 83050,
    "unit": "건",
-   "text": "83,417건",
-   "delta": -2383,
+   "text": "83,050건",
+   "delta": -367,
    "better": "down"
   }
  ],
  "blocked": [
   {
-   "what": "강북점(그외) 무매출 706건 · 직전 회차보다 ▲71건",
-   "size": 706,
+   "what": "강서점(직영점) 무매출 6,757건 · 직전 회차보다 ▲286건",
+   "size": 6757,
    "unit": "건",
-   "size_text": "706건",
-   "delta": 71,
+   "size_text": "6,757건",
+   "delta": 286,
    "better": "down",
    "deadline": null
   },
   {
-   "what": "수성점(그외) 무매출 848건 · 직전 회차보다 ▲29건",
-   "size": 848,
+   "what": "동수원(직영점) 무매출 2,681건 · 직전 회차보다 ▲91건",
+   "size": 2681,
    "unit": "건",
-   "size_text": "848건",
-   "delta": 29,
+   "size_text": "2,681건",
+   "delta": 91,
+   "better": "down",
+   "deadline": null
+  },
+  {
+   "what": "강남점(직영점) 무매출 4,392건 · 직전 회차보다 ▲83건",
+   "size": 4392,
+   "unit": "건",
+   "size_text": "4,392건",
+   "delta": 83,
+   "better": "down",
+   "deadline": null
+  },
+  {
+   "what": "송파점(직영점) 무매출 4,282건 · 직전 회차보다 ▲37건",
+   "size": 4282,
+   "unit": "건",
+   "size_text": "4,282건",
+   "delta": 37,
+   "better": "down",
+   "deadline": null
+  },
+  {
+   "what": "산본점(직영점) 무매출 1,798건 · 직전 회차보다 ▲34건",
+   "size": 1798,
+   "unit": "건",
+   "size_text": "1,798건",
+   "delta": 34,
    "better": "down",
    "deadline": null
   }
