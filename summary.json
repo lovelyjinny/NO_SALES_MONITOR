@@ -2,80 +2,34 @@
  "board": "no-sales",
  "stage": 6,
  "unit": "건",
- "asof": "2026-12-18",
- "generated": "2026-12-18 09:14:48",
- "source": "무매출·미출고 분석 2026-12-18 회차 (직전 2026-12-14 대비)",
+ "asof": "2026-12-21",
+ "generated": "2026-12-21 08:49:05",
+ "source": "무매출·미출고 분석 2026-12-21 회차 (직전 2026-12-18 대비)",
  "key": [
   {
    "name": "무매출 스타일",
-   "value": 3964,
+   "value": 3830,
    "unit": "건",
-   "text": "3,964건",
-   "delta": 62,
+   "text": "3,830건",
+   "delta": -134,
    "better": "down"
   },
   {
    "name": "미출고 스타일",
-   "value": 15507,
+   "value": 15531,
    "unit": "건",
-   "text": "15,507건",
-   "delta": 747,
+   "text": "15,531건",
+   "delta": 24,
    "better": "down"
   },
   {
    "name": "지점×스타일 무매출",
-   "value": 78871,
+   "value": 76313,
    "unit": "건",
-   "text": "78,871건",
-   "delta": -1762,
+   "text": "76,313건",
+   "delta": -2558,
    "better": "down"
   }
  ],
- "blocked": [
-  {
-   "what": "천호2점(직영점) 무매출 3,541건 · 직전 회차보다 ▲61건",
-   "size": 3541,
-   "unit": "건",
-   "size_text": "3,541건",
-   "delta": 61,
-   "better": "down",
-   "deadline": null
-  },
-  {
-   "what": "송파점(직영점) 무매출 4,141건 · 직전 회차보다 ▲45건",
-   "size": 4141,
-   "unit": "건",
-   "size_text": "4,141건",
-   "delta": 45,
-   "better": "down",
-   "deadline": null
-  },
-  {
-   "what": "순천점(직영점) 무매출 1,334건 · 직전 회차보다 ▲28건",
-   "size": 1334,
-   "unit": "건",
-   "size_text": "1,334건",
-   "delta": 28,
-   "better": "down",
-   "deadline": null
-  },
-  {
-   "what": "강남점(직영점) 무매출 4,322건 · 직전 회차보다 ▲19건",
-   "size": 4322,
-   "unit": "건",
-   "size_text": "4,322건",
-   "delta": 19,
-   "better": "down",
-   "deadline": null
-  },
-  {
-   "what": "NC대전 유성점(그외) 무매출 2,880건 · 직전 회차보다 ▲14건",
-   "size": 2880,
-   "unit": "건",
-   "size_text": "2,880건",
-   "delta": 14,
-   "better": "down",
-   "deadline": null
-  }
- ]
+ "blocked": []
 }
